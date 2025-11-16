@@ -3,10 +3,7 @@ package Bai_04;
 import java.awt.Graphics;
 import javax.swing.JPanel;
 
-/**
- * This panel solves Question 4(b).
- * This is the corrected version to match the PDF image.
- */
+
 public class DrawPanelQ4b extends JPanel {
 
     private static final int STEPS = 15;
