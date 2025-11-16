@@ -4,7 +4,6 @@ import javax.swing.JFrame;
 import javax.swing.JOptionPane;
 
 public class BarChartApp {
-
     public static void main(String[] args) {
         
         int numBars = 5;
@@ -12,11 +11,9 @@ public class BarChartApp {
 
         // 1. Read all five integer numbers using dialogs
         for (int i = 0; i < numBars; i++) {
-            
-            // Show an input dialog box
             String input = JOptionPane.showInputDialog(
-                null, // Parent component (null = centered on screen)
-                "Enter the length of the bar " + (i + 1) + ":", // Message
+                null,
+                "Enter the length of the bar " + (i + 1) + ":",
                 "Input", // Dialog title
                 JOptionPane.QUESTION_MESSAGE
             );
@@ -32,9 +29,8 @@ public class BarChartApp {
         JFrame frame = new JFrame("Bar Chart Display");
         
         BarChartPanel chartPanel = new BarChartPanel(barLengths);
-        
+
         frame.add(chartPanel);
-        
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         frame.setSize(400, 300);
         frame.setLocationRelativeTo(null);

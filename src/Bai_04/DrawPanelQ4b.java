@@ -35,19 +35,19 @@ public class DrawPanelQ4b extends JPanel {
             
             // --- Draw the four corners ---
 
-            // 1. Bottom-Left Corner (This one was correct in your image)
+            // 1. Bottom-Left Corner
             // Connects: Left Edge (moving down) -> Bottom Edge (moving right)
             g.drawLine(0, y_si, x_i, height);
 
-            // 2. Top-Right Corner (This one was also correct in your image)
+            // 2. Top-Right Corner
             // Connects: Top Edge (moving right) -> Right Edge (moving down)
             g.drawLine(x_i, 0, width, y_si);
 
-            // 3. Top-Left Corner (CHECK THIS LINE)
+            // 3. Top-Left Corner
             // Connects: Top Edge (moving left) -> Left Edge (moving down)
             g.drawLine(x_si, 0, 0, y_i);
 
-            // 4. Bottom-Right Corner (CHECK THIS LINE)
+            // 4. Bottom-Right Corner
             // Connects: Right Edge (moving down) -> Bottom Edge (moving left)
             g.drawLine(width, y_i, x_si, height);
             

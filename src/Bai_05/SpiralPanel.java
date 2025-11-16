@@ -36,7 +36,7 @@ public class SpiralPanel extends JPanel {
             }
         }
 
-        //Part (b): Circular Spiral (Corrected Logic)
+        //Part (b): Circular Spiral
         int centerX = getWidth() * 3 / 4;
         int centerY = getHeight() / 2;
         int radius = 10;

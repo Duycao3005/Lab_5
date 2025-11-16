@@ -25,12 +25,11 @@ public class BarChartPanel extends JPanel {
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
 
-        int barHeight = 20; // Height of each bar
-        int spacing = 10;   // Space between bars
+        int barHeight = 20;
+        int spacing = 10;
         int x = 20;
         int y = 20;
 
-        // Loop through all the bar lengths
         for (int i = 0; i < barLengths.length; i++) {            
             g.setColor(colors[i % colors.length]);
             g.fillRect(x, y, barLengths[i], barHeight);           
